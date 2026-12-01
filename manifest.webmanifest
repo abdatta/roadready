@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Roadready Learn — California DMV",
+  "name": "Roadready Learn \u2014 California DMV",
   "short_name": "Roadready",
-  "description": "Short handbook lessons, recall checks, and offline California DMV practice.",
+  "description": "One complete handbook path with short rule cards, important numbers, original diagrams, and offline recall checks.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -10,12 +10,33 @@
   "theme_color": "#234e41",
   "lang": "en",
   "icons": [
-    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
-    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
-    {"src":"icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ],
   "shortcuts": [
-    {"name":"Learning path","url":"./"},
-    {"name":"Original quiz","url":"./practice/"}
+    {
+      "name": "Learning path",
+      "url": "./"
+    },
+    {
+      "name": "Original quiz",
+      "url": "./practice/"
+    }
   ]
 }

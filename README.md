@@ -1,6 +1,6 @@
 # Roadready Learn
 
-A browser-local California DMV study app with a one-day path, twelve handbook modules, scenarios, three-question recall checks, six-question checkpoints, and a fifteen-question final review. Includes an unchanged copy of the original quiz under `practice/`.
+A browser-local California DMV study app with one comprehensive path, twelve handbook modules, short topic cards, highlighted numeric rules, original illustrations, five-question module checks, six-question checkpoints, and a fifteen-question final review. Includes an unchanged copy of the original quiz under `practice/`.
 
 ## Run locally
 
@@ -10,11 +10,11 @@ Use `python -m http.server 8765` from this directory, then open `http://localhos
 
 Open the GitHub Pages site in Safari on iPhone or Chrome on Android. Use **Add to Home Screen** or **Install app**. The app contains installation help.
 
-After a successful first load, lessons, quizzes, and source text are cached offline. Use **Install & offline → Download full handbook** to save all source images and the PDF. The optional handbook download is approximately 24 MB. Browser storage can be evicted. Export backups to preserve progress and move it between devices or origins.
+After a successful first load, topic cards, original topic illustrations, quizzes, and source text are cached offline. Use **Install & offline → Download full handbook** to save all source images and the PDF. The optional handbook download is approximately 24 MB. Browser storage can be evicted. Export backups to preserve progress and move it between devices or origins.
 
 ## Learning design
 
-Short lessons are followed by retrieval practice and explanatory feedback. Every three modules have a checkpoint. Optional test-out checks let an experienced learner move faster. Manual skips are distinguished from successful recall. Study goals are not official DMV passing scores or guarantees of readiness.
+The instructional text from printed pages 1–84 is organized into short topic cards. `coverage.json` records page coverage. Original sign charts and illustrations preserve visual information; the kiosk advertisement is condensed and glossary reformatted. No percentage of future exam questions is asserted. Topic cards and number boards are followed by retrieval practice and explanatory feedback. Every three modules have a checkpoint. Optional test-out checks let an experienced learner move faster. Manual skips are distinguished from successful recall. Study goals are not official DMV passing scores or guarantees of readiness.
 
 ## Data and privacy
 
