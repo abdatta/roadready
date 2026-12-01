@@ -1,0 +1,31 @@
+# Roadready Learn
+
+A browser-local California DMV study app with a one-day path, twelve handbook modules, scenarios, three-question recall checks, six-question checkpoints, and a fifteen-question final review. Includes an unchanged copy of the original quiz under `practice/`.
+
+## Run locally
+
+Use `python -m http.server 8765` from this directory, then open `http://localhost:8765/`. No build or dependencies are required. Service workers require HTTPS or localhost.
+
+## Install on a phone
+
+Open the GitHub Pages site in Safari on iPhone or Chrome on Android. Use **Add to Home Screen** or **Install app**. The app contains installation help.
+
+After a successful first load, lessons, quizzes, and source text are cached offline. Use **Install & offline → Download full handbook** to save all source images and the PDF. The optional handbook download is approximately 24 MB. Browser storage can be evicted. Export backups to preserve progress and move it between devices or origins.
+
+## Learning design
+
+Short lessons are followed by retrieval practice and explanatory feedback. Every three modules have a checkpoint. Optional test-out checks let an experienced learner move faster. Manual skips are distinguished from successful recall. Study goals are not official DMV passing scores or guarantees of readiness.
+
+## Data and privacy
+
+Progress and notes use browser localStorage; there is no server database, analytics, or account. Export/import supports moving progress and merging notes. Publishing source does not publish personal progress or notes. The original hosted site's storage is separate; export its notes and import them here.
+
+## Sources and license
+
+California Driver’s Handbook, California Department of Motor Vehicles, licensed under CC BY-NC 4.0. Source: https://www.dmv.ca.gov/portal/file/california-driver-handbook-pdf/
+
+Handbook revision: June 2025; checked December 1, 2026. The included PDF matched the current DMV download by SHA-256: `b29cbf3566b0886e208cdea6aa8eb82af96db61ed72a8b965d7ff4843016fefd`.
+
+Handbook, page images, adapted lessons, and practice content are provided for noncommercial educational use with attribution. License: https://creativecommons.org/licenses/by-nc/4.0/. Not affiliated with DMV. Practice questions are original adaptations, not official exam questions. Refer to the official handbook and current DMV guidance for full rules and updates.
+
+The original quiz UI loads fonts from Google Fonts; it falls back to system fonts offline. The original files are preserved without edits.
