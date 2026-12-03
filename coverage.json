@@ -1,8 +1,8 @@
 {
   "sourceSha256": "b29cbf3566b0886e208cdea6aa8eb82af96db61ed72a8b965d7ff4843016fefd",
   "scope": "Printed pages 1–84. Main instructional text is preserved in topic cards. Sign charts, BAC table, and form use original illustrations. Kiosk advertisement is condensed; glossary is reformatted. No percentage of future exam questions is asserted.",
-  "topics": 322,
-  "figures": 44,
+  "topics": 331,
+  "figures": 53,
   "pages": [
     {
       "pdfPage": 7,
@@ -1243,5 +1243,6 @@
       "omittedNonInstructionalLines": 1,
       "hasSourceText": true
     }
-  ]
+  ],
+  "figurePlacements": 55
 }

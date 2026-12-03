@@ -29,3 +29,13 @@ Handbook revision: June 2025; checked December 1, 2026. The included PDF matched
 Handbook, page images, adapted lessons, and practice content are provided for noncommercial educational use with attribution. License: https://creativecommons.org/licenses/by-nc/4.0/. Not affiliated with DMV. Practice questions are original adaptations, not official exam questions. Refer to the official handbook and current DMV guidance for full rules and updates.
 
 The original quiz UI loads fonts from Google Fonts; it falls back to system fonts offline. The original files are preserved without edits.
+
+## Listening, contextual notes, and diagram placement
+
+Each topic card has one read-aloud play/pause control and one note control. Autoplay is opt-in and continues through the currently displayed cards, stopping at the end of the module or on navigation. Speech uses the browser/device voice service; an installed local voice is needed for offline speech.
+
+The fixed notes bubble opens module notes; a card’s note button attaches the note to that card. Notes can be edited in the drawer, drafts persist locally, and existing notes and lesson drafts stay hidden during a quiz. Quiz drafts use separate per-run storage.
+
+`scripts/curate-diagrams.py` applies explicit reviewed placements and crops. `diagram-placement-audit.json` records the matching rule and rationale for every diagram placement. Shared intersection diagrams are intentionally repeated for the relevant numbered turn; combined lane and sign diagrams are split by meaning. Stable topic IDs preserve existing reading progress and note associations.
+
+Validation: `node tests/study-extras.cjs` checks voice choice, autoplay/cancel behavior, stable card IDs, and every diagram placement. `node tests/sw-migration.cjs` checks offline handbook preservation during updates.

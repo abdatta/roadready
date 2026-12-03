@@ -1,0 +1,502 @@
+{
+  "reviewed": "2026-12-02",
+  "method": "Every original figure was compared with its source page and the rule text. Placements are explicit, not based on heading similarity. Combined figures were split; shared intersections are deliberately repeated for the numbered case.",
+  "uniqueIllustrations": 53,
+  "placements": [
+    {
+      "src": "figures/16-0.webp",
+      "page": 16,
+      "title": "Hand-and-arm signals",
+      "afterItem": 0,
+      "topicId": "topic-39",
+      "topic": "Signaling",
+      "reason": "The paragraph introduces hand signals when electric signals cannot be used."
+    },
+    {
+      "src": "figures/19-0.webp",
+      "page": 19,
+      "title": "Double-yellow turning exceptions",
+      "afterItem": 3,
+      "topicId": "topic-50",
+      "topic": "Double Solid Yellow Lines",
+      "reason": "The rule distinguishes passing restrictions from permitted turns."
+    },
+    {
+      "src": "figures/20-0.webp",
+      "page": 20,
+      "title": "End-of-lane markings",
+      "afterItem": 0,
+      "topicId": "topic-55",
+      "topic": "End of Lane Markings",
+      "reason": "Split from the yield-line illustration; belongs with the lane-ending explanation."
+    },
+    {
+      "src": "figures/20-1.webp",
+      "page": 20,
+      "title": "A yield line of white triangles",
+      "afterItem": 0,
+      "topicId": "topic-56",
+      "topic": "Yield Line",
+      "reason": "The text explains the triangles and where to yield."
+    },
+    {
+      "src": "figures/21-0.webp",
+      "page": 21,
+      "title": "Numbered traffic lanes",
+      "afterItem": 0,
+      "topicId": "topic-57",
+      "topic": "Choosing a Lane",
+      "reason": "The text names lanes 1, 2, and 3."
+    },
+    {
+      "src": "figures/22-0.webp",
+      "page": 22,
+      "title": "Center left-turn lane",
+      "afterItem": 0,
+      "topicId": "topic-63",
+      "topic": "Center Left Turn Lanes",
+      "reason": "Move from part 2 to the first definition of this lane."
+    },
+    {
+      "src": "figures/24-0.webp",
+      "page": 24,
+      "title": "Right-turn lane position",
+      "afterItem": 1,
+      "topicId": "topic-69",
+      "topic": "Right Turns",
+      "reason": "Show the diagram as soon as right-turn positioning is introduced."
+    },
+    {
+      "src": "figures/25-0.webp",
+      "page": 25,
+      "title": "A dedicated right-turn lane",
+      "afterItem": 0,
+      "topicId": "topic-74",
+      "topic": "Right Turn onto a Road with a Dedicated Lane",
+      "reason": "This road layout is the dedicated-lane case, not an ordinary left turn."
+    },
+    {
+      "src": "figures/25-1.webp",
+      "page": 25,
+      "title": "Starting position for a left turn",
+      "afterItem": 1,
+      "topicId": "topic-75",
+      "topic": "Left Turns",
+      "reason": "Show the layout in the first left-turn card."
+    },
+    {
+      "src": "figures/25-1.webp",
+      "page": 25,
+      "title": "Avoid cutting the corner",
+      "afterItem": 4,
+      "topicId": "topic-76",
+      "topic": "Left Turns",
+      "reason": "Repeat the relevant diagram at the warning about entering oncoming traffic."
+    },
+    {
+      "src": "figures/27-0.webp",
+      "page": 27,
+      "title": "Two-way left turn: follow car 1",
+      "afterItem": 0,
+      "topicId": "topic-83",
+      "topic": "1. Left turn from a two-way street.",
+      "reason": "Car 1 illustrates the left-turn rule. The shared image also contains car 2."
+    },
+    {
+      "src": "figures/27-0.webp",
+      "page": 27,
+      "title": "Right turn: follow car 2",
+      "afterItem": 0,
+      "topicId": "topic-83-right-turn",
+      "topic": "2. Right turn",
+      "reason": "The shared intersection is repeated beside its separate right-turn rule."
+    },
+    {
+      "src": "figures/27-1.webp",
+      "page": 27,
+      "title": "Two-way to one-way: follow car 3",
+      "afterItem": 0,
+      "topicId": "topic-84",
+      "topic": "3. Left turn from a two-way street onto a one-way street.",
+      "reason": "Matches numbered turn example 3."
+    },
+    {
+      "src": "figures/27-2.webp",
+      "page": 27,
+      "title": "One-way to two-way: follow car 4",
+      "afterItem": 0,
+      "topicId": "topic-85",
+      "topic": "4. Left turn from a one-way street onto a two-way street.",
+      "reason": "Matches numbered turn example 4, not the overview card."
+    },
+    {
+      "src": "figures/28-0.webp",
+      "page": 28,
+      "title": "One-way left turn: follow car 5",
+      "afterItem": 0,
+      "topicId": "topic-86",
+      "topic": "5. Left turn from a one-way street onto a one-way street.",
+      "reason": "Move away from Braking to its exact turn example."
+    },
+    {
+      "src": "figures/28-1.webp",
+      "page": 28,
+      "title": "One-way right turn: follow car 6",
+      "afterItem": 0,
+      "topicId": "topic-87",
+      "topic": "6. Right turn from a one-way street onto a one-way street.",
+      "reason": "Move away from Braking to its exact turn example."
+    },
+    {
+      "src": "figures/28-2.webp",
+      "page": 28,
+      "title": "T-intersection turn: follow car 7",
+      "afterItem": 0,
+      "topicId": "topic-88",
+      "topic": "7. Turn at a T intersection from a one-way street onto a two-way street.",
+      "reason": "Move away from Braking to its exact turn example."
+    },
+    {
+      "src": "figures/32-0.webp",
+      "page": 32,
+      "title": "Parallel parking: line up",
+      "afterItem": 0,
+      "topicId": "topic-101",
+      "topic": "Parallel Parking",
+      "reason": "Split the tall sequence so each stage remains readable on a phone."
+    },
+    {
+      "src": "figures/32-1.webp",
+      "page": 32,
+      "title": "Parallel parking: begin backing",
+      "afterItem": 1,
+      "topicId": "topic-101",
+      "topic": "Parallel Parking",
+      "reason": "The second portion belongs beside blind-spot checks and backing."
+    },
+    {
+      "src": "figures/32-2.webp",
+      "page": 32,
+      "title": "Parallel parking: straighten",
+      "afterItem": 2,
+      "topicId": "topic-101",
+      "topic": "Parallel Parking",
+      "reason": "The third stage belongs beside straightening and curb distance."
+    },
+    {
+      "src": "figures/33-0.webp",
+      "page": 33,
+      "title": "Wheel direction when parking on a hill",
+      "afterItem": 4,
+      "topicId": "topic-104",
+      "topic": "Parking on a Hill",
+      "reason": "All three cases are explained in this same card."
+    },
+    {
+      "src": "figures/34-0.webp",
+      "page": 34,
+      "title": "Colored curbs",
+      "afterItem": 0,
+      "topicId": "topic-105",
+      "topic": "Parking at Colored Curbs",
+      "reason": "Move from the blue-curb continuation to the first colored-curb explanation."
+    },
+    {
+      "src": "figures/42-0.webp",
+      "page": 42,
+      "title": "Red and white regulatory signs",
+      "afterItem": 0,
+      "topicId": "topic-141",
+      "topic": "Red and white regulatory signs",
+      "reason": "This card names this sign family."
+    },
+    {
+      "src": "figures/42-1.webp",
+      "page": 42,
+      "title": "White regulatory signs",
+      "afterItem": 0,
+      "topicId": "topic-141-white",
+      "topic": "White regulatory signs",
+      "reason": "Separate the regulatory chart from other sign families."
+    },
+    {
+      "src": "figures/42-2.webp",
+      "page": 42,
+      "title": "Work-zone signs",
+      "afterItem": 0,
+      "topicId": "topic-141-work",
+      "topic": "Construction and maintenance signs",
+      "reason": "Separate work-zone warnings from regulatory signs."
+    },
+    {
+      "src": "figures/42-3.webp",
+      "page": 42,
+      "title": "Guide signs",
+      "afterItem": 0,
+      "topicId": "topic-141-guide",
+      "topic": "Guide signs",
+      "reason": "Split the combined guide/hazard/slow-vehicle image."
+    },
+    {
+      "src": "figures/42-4.webp",
+      "page": 42,
+      "title": "Hazardous-load placards",
+      "afterItem": 0,
+      "topicId": "topic-141-hazard",
+      "topic": "Hazardous-load placards",
+      "reason": "Keep the dangerous-load symbols with their own explanation."
+    },
+    {
+      "src": "figures/42-5.webp",
+      "page": 42,
+      "title": "Slow-moving vehicle triangle",
+      "afterItem": 0,
+      "topicId": "topic-141-slow",
+      "topic": "Slow-moving vehicle sign",
+      "reason": "Keep the triangle with its own meaning."
+    },
+    {
+      "src": "figures/43-0.webp",
+      "page": 43,
+      "title": "Surface and traffic-flow warnings",
+      "afterItem": 0,
+      "topicId": "topic-142",
+      "topic": "Warning signs: road surface and traffic flow",
+      "reason": "First warning-sign row matches this topic."
+    },
+    {
+      "src": "figures/43-1.webp",
+      "page": 43,
+      "title": "Lanes, signals, and crossings",
+      "afterItem": 3,
+      "topicId": "topic-142-lanes",
+      "topic": "Warning signs: lanes, signals, and crossings",
+      "reason": "Each symbol is named in this card."
+    },
+    {
+      "src": "figures/43-2.webp",
+      "page": 43,
+      "title": "Added lanes and junctions",
+      "afterItem": 3,
+      "topicId": "topic-142-junctions",
+      "topic": "Warning signs: added lanes and junctions",
+      "reason": "Each symbol is named in this card."
+    },
+    {
+      "src": "figures/43-3.webp",
+      "page": 43,
+      "title": "Direction and curves",
+      "afterItem": 3,
+      "topicId": "topic-142-curves",
+      "topic": "Warning signs: direction and curves",
+      "reason": "Each symbol is named in this card."
+    },
+    {
+      "src": "figures/44-0.webp",
+      "page": 44,
+      "title": "Do not enter",
+      "afterItem": 0,
+      "topicId": "topic-143",
+      "topic": "Red and White Regulatory Sign",
+      "reason": "Already matched; retained directly after its explanation."
+    },
+    {
+      "src": "figures/44-1.webp",
+      "page": 44,
+      "title": "Wrong way",
+      "afterItem": 0,
+      "topicId": "topic-144",
+      "topic": "WRONG WAY Sign",
+      "reason": "Already matched; retained directly after its explanation."
+    },
+    {
+      "src": "figures/44-2.webp",
+      "page": 44,
+      "title": "A prohibited action",
+      "afterItem": 0,
+      "topicId": "topic-145",
+      "topic": "Red Circle with a Red Line Through It",
+      "reason": "Already matched; retained directly after its explanation."
+    },
+    {
+      "src": "figures/44-3.webp",
+      "page": 44,
+      "title": "Railroad warning",
+      "afterItem": 0,
+      "topicId": "topic-146",
+      "topic": "Yellow and Black Circular Sign or X-shaped Sign",
+      "reason": "Already matched; retained directly after its explanation."
+    },
+    {
+      "src": "figures/44-4.webp",
+      "page": 44,
+      "title": "Five-sided school warning",
+      "afterItem": 0,
+      "topicId": "topic-147",
+      "topic": "5-sided Sign",
+      "reason": "Already matched; retained directly after its explanation."
+    },
+    {
+      "src": "figures/46-0.webp",
+      "page": 46,
+      "title": "Roundabout overview",
+      "afterItem": 0,
+      "topicId": "topic-154",
+      "topic": "Roundabouts",
+      "reason": "Move the overview to the first roundabout explanation."
+    },
+    {
+      "src": "figures/46-1.webp",
+      "page": 46,
+      "title": "Roundabout: turn right",
+      "afterItem": 3,
+      "topicId": "topic-155",
+      "topic": "Roundabouts",
+      "reason": "The yellow path belongs immediately after the right-turn instruction."
+    },
+    {
+      "src": "figures/46-2.webp",
+      "page": 46,
+      "title": "Roundabout: go straight",
+      "afterItem": 4,
+      "topicId": "topic-155",
+      "topic": "Roundabouts",
+      "reason": "The red path belongs immediately after the straight-through instruction."
+    },
+    {
+      "src": "figures/46-3.webp",
+      "page": 46,
+      "title": "Roundabout: turn left",
+      "afterItem": 0,
+      "topicId": "topic-156",
+      "topic": "Roundabouts",
+      "reason": "The blue path belongs immediately after the left-turn instruction."
+    },
+    {
+      "src": "figures/48-0.webp",
+      "page": 48,
+      "title": "A truck’s blind spots",
+      "afterItem": 0,
+      "topicId": "topic-163",
+      "topic": "Blind Spots (the No Zone)",
+      "reason": "Correct topic, but recrop the full No Zone diagram instead of clipping it."
+    },
+    {
+      "src": "figures/50-0.webp",
+      "page": 50,
+      "title": "Do not turn in front of light rail",
+      "afterItem": 2,
+      "topicId": "topic-170",
+      "topic": "Light Rail Vehicles",
+      "reason": "Place at the exact warning, rather than after all the other advice."
+    },
+    {
+      "src": "figures/51-0.webp",
+      "page": 51,
+      "title": "Yield to an approaching emergency vehicle",
+      "afterItem": 0,
+      "topicId": "topic-173",
+      "topic": "Emergency Vehicles",
+      "reason": "Place beside the pull-right-and-stop rule."
+    },
+    {
+      "src": "figures/53-0.webp",
+      "page": 53,
+      "title": "Turn examples for bicyclists",
+      "afterItem": 4,
+      "topicId": "topic-181",
+      "topic": "Bicyclist Responsibilities",
+      "reason": "Move from the brakes/use-a-bike-lane continuation to the turning instruction."
+    },
+    {
+      "src": "figures/54-0.webp",
+      "page": 54,
+      "title": "Safe bicycle passing space",
+      "afterItem": 1,
+      "topicId": "topic-186",
+      "topic": "Passing a Bicyclist",
+      "reason": "Move from the next card to the three-foot clearance rule."
+    },
+    {
+      "src": "figures/54-1.webp",
+      "page": 54,
+      "title": "Unsafe bicycle passing space",
+      "afterItem": 1,
+      "topicId": "topic-186",
+      "topic": "Passing a Bicyclist",
+      "reason": "The incorrect example is paired with the safe example at the same rule."
+    },
+    {
+      "src": "figures/56-0.webp",
+      "page": 56,
+      "title": "Hazardous-load placards",
+      "afterItem": 0,
+      "topicId": "topic-192",
+      "topic": "Vehicles with Hazardous Loads",
+      "reason": "Already matched; retain beside the dangerous-load rule."
+    },
+    {
+      "src": "figures/56-1.webp",
+      "page": 56,
+      "title": "School bus red lights",
+      "afterItem": 0,
+      "topicId": "topic-196",
+      "topic": "Around Children",
+      "reason": "Move from school-area speed to the school-bus stopping rule and its exceptions."
+    },
+    {
+      "src": "figures/63-0.webp",
+      "page": 63,
+      "title": "Space around your vehicle",
+      "afterItem": 4,
+      "topicId": "topic-219",
+      "topic": "Be Aware of Your Surroundings",
+      "reason": "The image colors match this card’s four-part legend."
+    },
+    {
+      "src": "figures/64-0.webp",
+      "page": 64,
+      "title": "Blind spots beside your car",
+      "afterItem": 0,
+      "topicId": "topic-224",
+      "topic": "Blind Spots",
+      "reason": "Move from the next action-list card to the definition of blind spots."
+    },
+    {
+      "src": "figures/71-0.webp",
+      "page": 71,
+      "title": "Why seat belts matter",
+      "afterItem": 1,
+      "topicId": "topic-253",
+      "topic": "Seat Belts",
+      "reason": "Move away from pregnancy advice to the collision/seat-belt explanation."
+    },
+    {
+      "src": "figures/76-0.webp",
+      "page": 76,
+      "title": "Rail-crossing escape route and orange crash area",
+      "afterItem": 1,
+      "topicId": "topic-274",
+      "topic": "Disabled Vehicles on Railroad Tracks",
+      "reason": "The train-approaching case explains this diagram; recrop the whole escape scene."
+    },
+    {
+      "src": "figures/79-0.webp",
+      "page": 79,
+      "title": "Original BAC estimates: not a safe-driving calculator",
+      "afterItem": 2,
+      "topicId": "topic-286",
+      "topic": "Blood Alcohol Concentration (BAC) Limits",
+      "reason": "Place beside the chart introduction, before the separate boating note."
+    },
+    {
+      "src": "figures/87-0.webp",
+      "page": 87,
+      "title": "Example priority reexamination notice",
+      "afterItem": 0,
+      "topicId": "topic-309",
+      "topic": "Priority Reexamination",
+      "reason": "The paragraph explains the pictured notice."
+    }
+  ]
+}
